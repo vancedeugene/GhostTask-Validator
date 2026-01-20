@@ -1,0 +1,19 @@
+# Vagrant
+.vagrant/
+*.box
+
+# Logs & Reports
+logs/*.csv
+*.log
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+
+# OS generated
+.DS_Store
